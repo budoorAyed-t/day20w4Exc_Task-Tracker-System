@@ -9,7 +9,7 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.example</groupId>
-    <artifactId>TaskTrackerSystem_day5w4Exc</artifactId>
+    <artifactId>BankManagementSystem_d5w4Exc</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>TaskTrackerSystem_day5w4Exc</name>
     <description>TaskTrackerSystem_day5w4Exc</description>

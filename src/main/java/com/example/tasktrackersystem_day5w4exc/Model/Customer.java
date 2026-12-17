@@ -5,9 +5,8 @@ import lombok.Data;
 
 @Data
 @AllArgsConstructor
-public class Task {
+public class Customer {
     private String ID;
-    private String title;
-    private String description;
-    private boolean status;
+    private String username;
+    private double balance;
 }
